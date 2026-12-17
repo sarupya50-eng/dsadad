@@ -7,3 +7,9 @@ dependencies {
     modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.7+1.21.11'
 }
 java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+sourceSets {
+    main {
+        java { srcDirs = ['.']; include 'Mod.java', 'Screens.java' }
+        resources { srcDirs = ['.']; include 'fabric.mod.json' }
+    }
+}
